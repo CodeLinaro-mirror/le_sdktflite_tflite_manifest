@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<manifest>
+  <remote fetch="https://git.codelinaro.org" name="clo" review="codelinaro.org"/>
+  <default remote="clo" revision="refs/heads/TFLITE.SDK.1.0"/>
+  <project name="clo/le/tflite-tools" revision="ff13a17cbc3e8f1b47a4eb8b5c624619eb45c94f" upstream="refs/heads/tflite.tools.1.0.r1-rel" path="tflite-tools"/>
+</manifest>
