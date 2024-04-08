@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <manifest>
-  <remote fetch="https://git.codelinaro.org/clo/le" name="clo-le"/>
-  <default remote="clo-le" revision="dummy_revision" sync-c="true" sync-tags="false"/>
-  <project remote="clo-le" name="meta-qcom-ml" path="layers/meta-qti-ml" revision="87a62d87feb891afb89ee065061c6b30f28b86cd" upstream="refs/heads/iot-ml-qc.lnx.1.0.r1-rel"/>
+  <remote fetch="https://git.codelinaro.org" name="clo" review="codelinaro.org"/>
+  <default remote="clo" revision="refs/heads/LE.QCTFLITE.1.0" sync-j="8"/>
+  <project name="clo/le/meta-qcom-ml" path="layers/meta-qti-ml" revision="87a62d87feb891afb89ee065061c6b30f28b86cd" upstream="refs/heads/iot-ml-qc.lnx.1.0.r1-rel"/>
 </manifest>
